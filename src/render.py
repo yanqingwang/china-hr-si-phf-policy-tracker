@@ -213,7 +213,29 @@ def report(recs: list[dict], path: str, week: str) -> str:
     return path
 
 
-def inject_readme(readme_path: str, recs: list[dict], generated_on: str) -> None:
+INSURANCE_HEADING = "## 🏦 主要城市五险一金标准（2026年度）"
+INSURANCE_START = "<!-- INSURANCE-TABLE-START -->"
+INSURANCE_END = "<!-- INSURANCE-TABLE-END -->"
+# GitHub 渲染不了超大 README（表现为页面空白），同时 100MB 以上的文件会被拒绝推送。
+# 正常 README 约 200KB 以内；超过这个上限说明又出现了重复拼接，必须中止而不是提交。
+README_MAX_BYTES = 1024 * 1024
+
+
+def _insurance_section() -> str:
+    return (
+        INSURANCE_START + "\n"
+        + INSURANCE_HEADING + "\n\n"
+        + "> 经 glm-5.3-flash / kimi-k3 独立产出 + 豆包终审裁决（2026-10-23）。"
+        + "AI数据按研究日期；脚本数据仅在基数/比例/上下限变化时更新。详见 [`data/city_insurance_2026.json`](data/city_insurance_2026.json)。\n\n"
+        + insurance_table()
+        + "\n" + INSURANCE_END
+    )
+
+
+def inject_readme(readme_path: str, recs: list[dict], generated_on: str) -> bool:
+    """重建 README 的两个自动段。无数据时不写文件（保留上一版）。"""
+    if not recs:
+        return False
     with open(readme_path, encoding="utf-8") as f:
         md = f.read()
     block = (
@@ -223,25 +245,26 @@ def inject_readme(readme_path: str, recs: list[dict], generated_on: str) -> None
         + "\n<!-- AUTO-TABLE-END -->"
     )
     start = md.index("<!-- AUTO-TABLE-START -->")
-    end = md.index("<!-- AUTO-TABLE-END -->") + len("<!-- AUTO-TABLE-END -->")
+    end = md.index("<!-- AUTO-TABLE-END -->", start) + len("<!-- AUTO-TABLE-END -->")
     md = md[:start] + block + md[end:]
-    # 城市五险一金标准表（AI核实+多模型校验）
-    ins_anchor = "<!-- INSURANCE-TABLE-START -->"
-    ins_block = (
-        f"\n\n## 🏦 主要城市五险一金标准（2026年度）\n\n"
-        f"> 经 glm-5.3-flash / kimi-k3 独立产出 + 豆包终审裁决（2026-10-23）。"
-        f"AI数据按研究日期；脚本数据仅在基数/比例/上下限变化时更新。详见 [`data/city_insurance_2026.json`](data/city_insurance_2026.json)。\n\n"
-        + insurance_table()
-        + "\n<!-- INSURANCE-TABLE-END -->"
-    )
-    if ins_anchor in md:
-        s0 = md.index(ins_anchor)
-        e0 = md.index("<!-- INSURANCE-TABLE-END -->") + len("<!-- INSURANCE-TABLE-END -->")
-        md = md[:s0] + ins_block + md[e0:]
+
+    # 五险一金表：只保留文末唯一一段。历史版本曾因锚点缺失/顺序错乱被反复追加，
+    # 导致 README 每轮翻倍；这里先删掉所有旧段落（含残留锚点），再重建一段。
+    first = md.find(INSURANCE_HEADING)
+    if first == -1:
+        head = md
     else:
-        md = md + ins_block
+        last_end = md.rfind(INSURANCE_END)
+        head = md[:first] + (md[last_end + len(INSURANCE_END):] if last_end != -1 else "")
+    head = head.replace(INSURANCE_START, "").replace(INSURANCE_END, "")
+    new_md = head.rstrip() + "\n\n" + _insurance_section() + "\n"
+
+    size = len(new_md.encode("utf-8"))
+    if size > README_MAX_BYTES:
+        raise RuntimeError(f"README 重建后 {size} 字节，超过 {README_MAX_BYTES}，疑似重复拼接，已中止写入")
     with open(readme_path, "w", encoding="utf-8") as f:
-        f.write(md)
+        f.write(new_md)
+    return True
 
 
 def table(recs: list[dict]) -> str:

@@ -18,7 +18,7 @@ import yaml                                        # noqa: E402
 from src import util, normalize, merge             # noqa: E402
 from src import gov_search, gov_list, vendor_news, search_discovery, gov_city  # noqa: E402
 from src import render, mailer                     # noqa: E402
-from src import changes, summary_render            # noqa: E402
+from src import changes, summary_render, changelog  # noqa: E402
 
 ADAPTERS = {"gov_search": gov_search, "gov_list": gov_list,
             "vendor_news": vendor_news, "search_discovery": search_discovery,
@@ -127,6 +127,12 @@ def main() -> None:
     merged_prefold = merged                    # state 基于折叠前全集（历史 URL 也算见过）
     merged = merge.fold_history(merged)        # 同(区域,保险类型)折叠，主表同刻唯一
 
+    # 抓取全部失败时 merged 为空。此时若继续渲染，周报/README 会被空表覆盖，
+    # 上一版数据就丢了；保留现有文件，等下一轮有数据再更新。
+    if not merged:
+        print("本轮未采集到任何政策条目，保留上一版报告与 README（不写入空表）", file=sys.stderr)
+        return
+
     # state: 见过的 uid
     state_path = REPO_ROOT / "data" / "state.json"
     seen = set()
@@ -169,6 +175,10 @@ def main() -> None:
         summary_render.inject_readme(str(REPO_ROOT / "README.md"), summary)
     except Exception as exc:
         print(f"README 变化汇总注入失败: {type(exc).__name__}", file=sys.stderr)
+    try:
+        changelog.append(summary, today.isoformat())
+    except Exception as exc:
+        print(f"CHANGELOG 追加失败: {type(exc).__name__}", file=sys.stderr)
 
     # state/bucket
     items_path = REPO_ROOT / "data" / "items.json"

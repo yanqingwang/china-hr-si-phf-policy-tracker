@@ -61,7 +61,7 @@ def render_readme_section(summary: dict) -> str:
     gen = summary.get("generated_at", "")
     if gen:
         lines.append("")
-        lines.append(f"_更新时间：{gen[:16].replace('T', ' ')} UTC · 历史变化不保留_")
+        lines.append(f"_更新时间：{gen[:16].replace('T', ' ')} UTC · 完整历史见 [CHANGELOG.md](CHANGELOG.md)_")
     lines.append("<!-- CHANGES-SUMMARY-END -->")
     return "\n".join(lines)
 

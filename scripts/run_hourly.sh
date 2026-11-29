@@ -1,5 +1,6 @@
 #!/bin/bash
-# 每小时抓取尝试（72 小时窗口）：城市门户分页扫描 + Bing 尝试 + 汇总 → 推送 GitHub
+# 每小时抓取尝试（72 小时窗口）：城市门户分页扫描 + Bing 尝试 + 汇总 → 推送 aliyun-data
+# （main 分支只由周度 CI 提交，见 run_daily.sh 说明）
 # 含并发锁（上一轮未结束则跳过）与 72 小时自动过期
 # 保险数据规则：
 #   - 以已核实权威基准为准，绝不覆盖原始数据
@@ -47,24 +48,12 @@ git checkout -f main >> "$LOG" 2>&1
 
 # 2) 城市门户全量扫描（分页，抓年度基数/比例历史）
 "$PY" -m src.discover --full >> "$LOG" 2>&1
-cp data/discovery-aliyun.json /tmp/aliyun-hourly.json
 echo "city-portal: $(wc -c < data/discovery-aliyun.json) bytes" >> "$LOG"
 
-# 3) 推送 aliyun-data 分支
-git fetch origin aliyun-data:refs/remotes/origin/aliyun-data >> "$LOG" 2>&1 || true
-git branch -f aliyun-data origin/aliyun-data >> "$LOG" 2>&1 || git branch aliyun-data origin/main
-git checkout -f aliyun-data >> "$LOG" 2>&1
-cp /tmp/aliyun-hourly.json data/discovery-aliyun.json
-cp /tmp/aliyun-hourly.json .aliyun-data.json
-git add -f data/discovery-aliyun.json .aliyun-data.json
-git diff --cached --quiet || git commit -m "aliyun scan $(date -u +%Y-%m-%d_%H%M) [hourly]" >> "$LOG" 2>&1
-git push "$REMOTE" aliyun-data >> "$LOG" 2>&1 || git push --force "$REMOTE" aliyun-data >> "$LOG" 2>&1
-echo "aliyun-data 已推送" >> "$LOG"
-
-# 4) 回 main，全量抓取（含 Bing 尝试，限流时优雅降级）+ 汇总生成
+# 3) 回 main 工作区（产物稍后统一推送到 aliyun-data；main 只由周度 CI 提交）
 git checkout -f main >> "$LOG" 2>&1
-cp /tmp/aliyun-hourly.json data/discovery-aliyun.json
-rm -f /tmp/aliyun-hourly.json
+
+# 4) 全量抓取（含 Bing 尝试，限流时优雅降级）+ 汇总生成
 "$PY" -m src.main --detail --detail-cap 60 >> "$LOG" 2>&1
 
 # 5) 保险数据增量更新（仅变化才改基准；变化时写 $CHANGED 标记）
@@ -79,18 +68,9 @@ if [ -f "$CHANGED" ]; then
   echo "检测到变化，已生成带日期新版本" >> "$LOG"
 fi
 
-# 7) 提交 + 推送 main（含保险增量变更与报告）
-git config user.name "hr-policy-bot"
-git config user.email "actions@users.noreply.github.com"
-git add -A
-if git diff --cached --quiet; then
-  echo "no changes" >> "$LOG"
-else
-  git commit -m "hourly refresh $(date -u +%Y-%m-%d_%H%M)" >> "$LOG" 2>&1
-  git pull --rebase --autostash origin main >> "$LOG" 2>&1 || true
-  git push "$REMOTE" main >> "$LOG" 2>&1
-  echo "main 已推送" >> "$LOG"
-fi
+# 7) 推送产物到 aliyun-data（main 由周度 CI 汇总提交）
+bash "$REPO/scripts/publish_aliyun_data.sh" "$REPO" "$REMOTE" >> "$LOG" 2>&1
+echo "aliyun-data 推送结束" >> "$LOG"
 rm -f "$CHANGED"
 
 echo "=== $(date -u +%FT%TZ) 完成 ===" >> "$LOG"

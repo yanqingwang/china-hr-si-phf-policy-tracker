@@ -16,6 +16,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # 增量清单由服务器每日生成后推到 aliyun-data 分支（main 每周才更新，不能读 main 的旧文件）
+      - name: Fetch daily digest from aliyun-data
+        run: |
+          git fetch --depth=1 origin aliyun-data:refs/remotes/origin/aliyun-data 2>/dev/null || true
+          if git show origin/aliyun-data:data/digest_new.json > data/digest_new.json 2>/dev/null; then
+            echo "digest fetched: $(wc -c < data/digest_new.json) bytes"
+          else
+            echo "aliyun-data 上没有 digest_new.json（跳过，保留 main 的副本）"
+          fi
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"

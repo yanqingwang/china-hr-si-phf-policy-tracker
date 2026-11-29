@@ -55,18 +55,22 @@ jobs:
           pattern: discovery-shard-*
           path: data
           merge-multiple: true
-      - name: Pull Aliyun cloud data (aliyun-data branch, fallback URL)
+      - name: Pull Aliyun cloud data (aliyun-data branch)
         run: |
           git fetch origin aliyun-data:refs/remotes/origin/aliyun-data 2>/dev/null || true
-          if git show-ref --verify --quiet refs/remotes/origin/aliyun-data; then
-            if git show origin/aliyun-data:data/discovery-aliyun.json > data/discovery-aliyun.json 2>/dev/null; then
-              echo "aliyun data fetched: $(wc -c < data/discovery-aliyun.json) bytes"
-            else
-              echo "aliyun data unavailable on branch (skipped)"
-            fi
-          else
+          if ! git show-ref --verify --quiet refs/remotes/origin/aliyun-data; then
             echo "aliyun-data branch not found (skipped)"
+            exit 0
           fi
+          for f in data/discovery-aliyun.json data/digest_new.json \
+                   data/city_insurance_2026.json data/insurance_changes.json \
+                   data/changes_summary.json data/changes_state.json; do
+            if git show "origin/aliyun-data:$f" > "$f" 2>/dev/null; then
+              echo "fetched $f: $(wc -c < "$f") bytes"
+            fi
+          done
+          git show "origin/aliyun-data:reports/社保公积金政策.md" > "reports/社保公积金政策.md" 2>/dev/null \
+            && echo "fetched master insurance report" || true
       - name: Build weekly report & notify
         env:
           SMTP_USER: ${{ secrets.SMTP_USER }}

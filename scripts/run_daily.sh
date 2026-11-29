@@ -1,7 +1,8 @@
 #!/bin/bash
 # 每日社保公积金抓取（每天 03:00 CST）
 # 逻辑（按沟通要求）：
-#   - 城市门户分页扫描 + 汇总 → 推送 aliyun-data 与 main
+#   - 城市门户分页扫描 + 汇总 → 产物推送到 aliyun-data 分支；
+#     main 分支只由每周日的 GitHub Actions（weekly.yml）汇总提交，服务器不直接写 main
 #   - 保险数据严格增量更新：仅当 基数/比例/上下限 变化才更新+日期，绝不覆盖权威基准
 #   - 变化时生成「社保公积金政策_日期」新版本；无变化只刷新当前报告
 #   - 无补充公积金/双0/并入医保的险种行一律省略（统一规则 src/insurance_rules.py）
@@ -32,24 +33,12 @@ git checkout -f main >> "$LOG" 2>&1
 
 # 2) 城市门户全量扫描（分页，抓年度基数/比例历史）
 "$PY" -m src.discover --full >> "$LOG" 2>&1
-cp data/discovery-aliyun.json /tmp/aliyun-daily.json
 echo "city-portal: $(wc -c < data/discovery-aliyun.json) bytes" >> "$LOG"
 
-# 3) 推送 aliyun-data 分支
-git fetch origin aliyun-data:refs/remotes/origin/aliyun-data >> "$LOG" 2>&1 || true
-git branch -f aliyun-data origin/aliyun-data >> "$LOG" 2>&1 || git branch aliyun-data origin/main
-git checkout -f aliyun-data >> "$LOG" 2>&1
-cp /tmp/aliyun-daily.json data/discovery-aliyun.json
-cp /tmp/aliyun-daily.json .aliyun-data.json
-git add -f data/discovery-aliyun.json .aliyun-data.json
-git diff --cached --quiet || git commit -m "aliyun scan $(date -u +%Y-%m-%d) [daily]" >> "$LOG" 2>&1
-git push "$REMOTE" aliyun-data >> "$LOG" 2>&1 || git push --force "$REMOTE" aliyun-data >> "$LOG" 2>&1
-echo "aliyun-data 已推送" >> "$LOG"
-
-# 4) 回 main，全量抓取（含 Bing 尝试，限流时优雅降级）+ 汇总生成
+# 3) 回到 main 工作区（产物稍后统一推送到 aliyun-data）
 git checkout -f main >> "$LOG" 2>&1
-cp /tmp/aliyun-daily.json data/discovery-aliyun.json
-rm -f /tmp/aliyun-daily.json
+
+# 4) 全量抓取（含 Bing 尝试，限流时优雅降级）+ 汇总生成
 cp data/state.json /tmp/state_before.json 2>/dev/null || echo '{"seen":[]}' > /tmp/state_before.json
 "$PY" -m src.main --detail --detail-cap 60 >> "$LOG" 2>&1
 
@@ -70,18 +59,9 @@ if [ -f "$CHANGED" ]; then
   echo "检测到变化，已生成带日期新版本" >> "$LOG"
 fi
 
-# 7) 提交 + 推送 main
-git config user.name "hr-policy-bot"
-git config user.email "actions@users.noreply.github.com"
-git add -A
-if git diff --cached --quiet; then
-  echo "no changes" >> "$LOG"
-else
-  git commit -m "daily refresh $(date -u +%Y-%m-%d)" >> "$LOG" 2>&1
-  git pull --rebase --autostash origin main >> "$LOG" 2>&1 || true
-  git push "$REMOTE" main >> "$LOG" 2>&1
-  echo "main 已推送" >> "$LOG"
-fi
+# 7) 推送产物到 aliyun-data（main 由周度 CI 汇总提交）
+bash "$REPO/scripts/publish_aliyun_data.sh" "$REPO" "$REMOTE" >> "$LOG" 2>&1
+echo "aliyun-data 推送结束" >> "$LOG"
 rm -f "$CHANGED"
 
 echo "=== $(date -u +%FT%TZ) 每日抓取完成 ===" >> "$LOG"
