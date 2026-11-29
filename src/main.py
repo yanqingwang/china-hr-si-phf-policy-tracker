@@ -160,6 +160,15 @@ def main() -> None:
     render.report(merged, str(rep_dir / f"{week}.md"), week)
     render.report(merged, str(rep_dir / "weekly.md"), week)
 
+    # items 先落盘，changes.main() 才能把「本轮新增」与上一轮 state 对比出来
+    items_path = REPO_ROOT / "data" / "items.json"
+    try:
+        keep = json.loads(items_path.read_text(encoding="utf-8")) if items_path.exists() else []
+    except Exception:
+        keep = []
+    keep = new_recs + keep
+    items_path.write_text(json.dumps(keep[:300], ensure_ascii=False, indent=2, default=str), encoding="utf-8")
+
     # 变化摘要：对比上轮，产出邮件开头说明 + README 汇总（只保留最新一次）
     try:
         changes.main()
@@ -180,14 +189,6 @@ def main() -> None:
     except Exception as exc:
         print(f"CHANGELOG 追加失败: {type(exc).__name__}", file=sys.stderr)
 
-    # state/bucket
-    items_path = REPO_ROOT / "data" / "items.json"
-    try:
-        keep = json.loads(items_path.read_text(encoding="utf-8")) if items_path.exists() else []
-    except Exception:
-        keep = []
-    keep = new_recs + keep
-    items_path.write_text(json.dumps(keep[:300], ensure_ascii=False, indent=2, default=str), encoding="utf-8")
     state_path.write_text(json.dumps({"seen": sorted(seen)[-2000:], "updated_at": dt.datetime.now(dt.timezone.utc).isoformat()},
                                      ensure_ascii=False, indent=2), encoding="utf-8")
 
