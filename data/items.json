@@ -1,5 +1,48 @@
 [
   {
+    "uid": "0c41221a5c20",
+    "title": "宜昌人社青年获评湖北省首届“金牌社保规划师”",
+    "url": "http://rsj.yichang.gov.cn/content-22791-984353-1.html",
+    "publisher": "宜昌官方",
+    "publisher_rank": 4,
+    "region": "宜昌",
+    "region_city": "宜昌",
+    "district": null,
+    "category": "社保公积金",
+    "policy_type": "—",
+    "key": "968cbc26dcde",
+    "publish_date": "2026-11-26",
+    "effective_date": null,
+    "extracted": {},
+    "history": [
+      {
+        "uid": "72d45d026163",
+        "title": "社保“微创新”惠民增实效——伍家岗区“...",
+        "url": "http://rsj.yichang.gov.cn/content-22796-984345-1.html",
+        "publisher": "宜昌官方",
+        "publisher_rank": 4,
+        "region": "宜昌",
+        "region_city": "宜昌",
+        "district": null,
+        "category": "社保公积金",
+        "policy_type": "—",
+        "key": "968cbc26dcde",
+        "publish_date": "2026-11-24",
+        "effective_date": null,
+        "extracted": null,
+        "history": [],
+        "is_key": false,
+        "is_vendor": false,
+        "source_id": "city-portal",
+        "detail_text": null
+      }
+    ],
+    "is_key": false,
+    "is_vendor": false,
+    "source_id": "city-portal",
+    "detail_text": null
+  },
+  {
     "uid": "a5ca1e59b0eb",
     "title": "盐城 市人力资源和社会保障局 盐城 市人事考试服务平台",
     "url": "https://jsychrss.yancheng.gov.cn/col/col21905/",
@@ -16944,30 +16987,6 @@
     ],
     "quotes": [
       "2026年7月31日&ensp;&#0183;&ensp;（一）根据市统计局公布的2025年全市城镇非私营单位就业人员年平均工资，我市住房公积金缴存基数上限为 32969 …"
-    ]
-  },
-  {
-    "uid": "d3dee85d193a",
-    "title": "2026 年 成都住房公积金缴存基数 及 缴存 比例执行标准",
-    "url": "https://cdzfgjj.chengdu.gov.cn/cdgjj/c1156333/2026-07/07/fd37f4a045da4e9e9a84508158ed5f2b/files/74814d697bc34af890e7c4badf80495e.pdf",
-    "publisher": "成都官方",
-    "publisher_rank": 4,
-    "region": "成都",
-    "region_city": "成都",
-    "district": null,
-    "category": "社保公积金",
-    "policy_type": "公积金-基数",
-    "key": "2f660edcb4d7",
-    "publish_date": "2026-07-07",
-    "effective_date": null,
-    "extracted": {},
-    "history": [],
-    "is_key": true,
-    "is_vendor": false,
-    "source_id": "search-70cities",
-    "detail_text": "2026年7月7日&ensp;&#0183;&ensp;(二) 住房公积金缴存基数上限按 2025 年度成都市城镇非私营单位就业人员月平均工资的 3 倍确定,月缴存基数上限为 …",
-    "quotes": [
-      "2026年7月7日&ensp;&#0183;&ensp;(二) 住房公积金缴存基数上限按 2025 年度成都市城镇非私营单位就业人员月平均工资的 3 倍确定,月缴存基数上限为 …"
     ]
   }
 ]
