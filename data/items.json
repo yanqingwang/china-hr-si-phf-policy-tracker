@@ -1,5 +1,26 @@
 [
   {
+    "uid": "1d582da657f3",
+    "title": "零工不“零”就业有底气",
+    "url": "https://fuzhou.gov.cn/zwgk/gzdt/rcyw/202612/t20261206_5400243.htm",
+    "publisher": "福州官方",
+    "publisher_rank": 4,
+    "region": "福州",
+    "region_city": "福州",
+    "district": null,
+    "category": "其他",
+    "policy_type": "—",
+    "key": "df4f4ee24cc1",
+    "publish_date": null,
+    "effective_date": null,
+    "extracted": null,
+    "history": [],
+    "is_key": false,
+    "is_vendor": false,
+    "source_id": "city-portal",
+    "detail_text": null
+  },
+  {
     "uid": "0c41221a5c20",
     "title": "宜昌人社青年获评湖北省首届“金牌社保规划师”",
     "url": "http://rsj.yichang.gov.cn/content-22791-984353-1.html",
@@ -16911,82 +16932,6 @@
     "detail_text": "2026年10月8日&ensp;&#0183;&ensp;广东省人力资源和社会保障厅网站由广东省人力资源和社会保障厅主办，广东南方网络信息科技有限公司承办。 二、 …",
     "quotes": [
       "2026年10月8日&ensp;&#0183;&ensp;广东省人力资源和社会保障厅网站由广东省人力资源和社会保障厅主办，广东南方网络信息科技有限公司承办"
-    ]
-  },
-  {
-    "uid": "f6720da4887b",
-    "title": "成都住房公积金 管理委员会关于调整 成都住房公积金缴存基数 ...",
-    "url": "https://cdzfgjj.chengdu.gov.cn/cdgjj/c1156360/2026-07/31/content_74332212234b412c8221f0b6b4898e65.shtml",
-    "publisher": "成都官方",
-    "publisher_rank": 4,
-    "region": "成都",
-    "region_city": "成都",
-    "district": null,
-    "category": "社保公积金",
-    "policy_type": "公积金-基数",
-    "key": "2f660edcb4d7",
-    "publish_date": "2026-07-31",
-    "effective_date": null,
-    "extracted": {},
-    "history": [
-      {
-        "uid": "d3dee85d193a",
-        "title": "2026 年 成都住房公积金缴存基数 及 缴存 比例执行标准",
-        "url": "https://cdzfgjj.chengdu.gov.cn/cdgjj/c1156333/2026-07/07/fd37f4a045da4e9e9a84508158ed5f2b/files/74814d697bc34af890e7c4badf80495e.pdf",
-        "publisher": "成都官方",
-        "publisher_rank": 4,
-        "region": "成都",
-        "region_city": "成都",
-        "district": null,
-        "category": "社保公积金",
-        "policy_type": "公积金-基数",
-        "key": "2f660edcb4d7",
-        "publish_date": "2026-07-07",
-        "effective_date": null,
-        "extracted": {},
-        "history": [],
-        "is_key": true,
-        "is_vendor": false,
-        "source_id": "search-70cities",
-        "detail_text": "2026年7月7日&ensp;&#0183;&ensp;(二) 住房公积金缴存基数上限按 2025 年度成都市城镇非私营单位就业人员月平均工资的 3 倍确定,月缴存基数上限为 …",
-        "quotes": [
-          "2026年7月7日&ensp;&#0183;&ensp;(二) 住房公积金缴存基数上限按 2025 年度成都市城镇非私营单位就业人员月平均工资的 3 倍确定,月缴存基数上限为 …"
-        ]
-      },
-      {
-        "uid": "f651b176a2e7",
-        "title": "成都住房公积金 管理委员会关于公布 成都住房公积金缴存基数 ...",
-        "url": "https://www.chengdu.gov.cn/cdsrmzf/c178973/2025-09/10/content_464460c5d6134644ac78f77856f87dd9.shtml",
-        "publisher": "成都政府网",
-        "publisher_rank": 4,
-        "region": "成都",
-        "region_city": "成都",
-        "district": null,
-        "category": "社保公积金",
-        "policy_type": "公积金-基数",
-        "key": "2f660edcb4d7",
-        "publish_date": "2025-08-25",
-        "effective_date": null,
-        "extracted": {},
-        "history": [],
-        "is_key": true,
-        "is_vendor": false,
-        "source_id": "search-70cities",
-        "detail_text": "2025年8月25日&ensp;&#0183;&ensp;按照《住房公积金管理条例》《成都住房公积金管理委员会关于印发〈成都住房公积金缴存管理办法〉的通知》（成 …",
-        "quotes": [
-          "2025年8月25日&ensp;&#0183;&ensp;按照《住房公积金管理条例》《成都住房公积金管理委员会关于印发〈成都住房公积金缴存管理办法〉的通知》（成 …"
-        ]
-      }
-    ],
-    "is_key": true,
-    "is_vendor": false,
-    "source_id": "search-70cities",
-    "detail_text": "2026年7月31日&ensp;&#0183;&ensp;（一）根据市统计局公布的2025年全市城镇非私营单位就业人员年平均工资，我市住房公积金缴存基数上限为 32969 …",
-    "dup_links": [
-      "https://www.chengdu.gov.cn/cdsrmzf/c181713/2026-09/11/content_11134703e351482fae5f3ebc25accf0d.shtml"
-    ],
-    "quotes": [
-      "2026年7月31日&ensp;&#0183;&ensp;（一）根据市统计局公布的2025年全市城镇非私营单位就业人员年平均工资，我市住房公积金缴存基数上限为 32969 …"
     ]
   }
 ]

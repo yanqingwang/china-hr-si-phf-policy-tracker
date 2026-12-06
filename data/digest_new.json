@@ -1,41 +1,19 @@
 [
  {
-  "uid": "0c41221a5c20",
-  "title": "宜昌人社青年获评湖北省首届“金牌社保规划师”",
-  "url": "http://rsj.yichang.gov.cn/content-22791-984353-1.html",
-  "region": "宜昌",
-  "region_city": "宜昌",
+  "uid": "1d582da657f3",
+  "title": "零工不“零”就业有底气",
+  "url": "https://fuzhou.gov.cn/zwgk/gzdt/rcyw/202612/t20261206_5400243.htm",
+  "region": "福州",
+  "region_city": "福州",
   "district": null,
-  "category": "社保公积金",
+  "category": "其他",
   "policy_type": "—",
-  "publish_date": "2026-11-26",
+  "publish_date": null,
   "effective_date": null,
-  "publisher": "宜昌官方",
+  "publisher": "福州官方",
   "is_key": false,
-  "extracted": {},
-  "history": [
-   {
-    "uid": "72d45d026163",
-    "title": "社保“微创新”惠民增实效——伍家岗区“...",
-    "url": "http://rsj.yichang.gov.cn/content-22796-984345-1.html",
-    "publisher": "宜昌官方",
-    "publisher_rank": 4,
-    "region": "宜昌",
-    "region_city": "宜昌",
-    "district": null,
-    "category": "社保公积金",
-    "policy_type": "—",
-    "key": "968cbc26dcde",
-    "publish_date": "2026-11-24",
-    "effective_date": null,
-    "extracted": null,
-    "history": [],
-    "is_key": false,
-    "is_vendor": false,
-    "source_id": "city-portal",
-    "detail_text": null
-   }
-  ],
+  "extracted": null,
+  "history": [],
   "detail_text": null
  }
 ]
