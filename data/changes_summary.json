@@ -1,11 +1,20 @@
 {
- "generated_at": "2026-12-07T02:17:22+00:00",
+ "generated_at": "2026-12-07T21:46:32+00:00",
  "policy": {
-  "new_count": 0,
-  "new_cities": 0,
-  "cities": [],
-  "top_types": {},
-  "total_in_window": 300
+  "new_count": 6,
+  "new_cities": 6,
+  "cities": [
+   "大连",
+   "徐州",
+   "扬州",
+   "无锡",
+   "泉州",
+   "西安"
+  ],
+  "top_types": {
+   "—": 5,
+   "公积金": 1
+  }
  },
  "insurance": {
   "changed": false,
