@@ -1,12 +1,15 @@
 {
- "generated_at": "2026-12-13T21:29:32+00:00",
+ "generated_at": "2026-12-14T19:43:21+00:00",
  "policy": {
-  "new_count": 1,
-  "new_cities": 1,
+  "new_count": 5,
+  "new_cities": 3,
   "cities": [
+   "平顶山",
+   "昆明",
    "泸州"
   ],
   "top_types": {
+   "—": 4,
    "社保-失业": 1
   }
  },
