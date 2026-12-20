@@ -1,8 +1,8 @@
 [
  {
-  "uid": "ae6ef70c0122",
-  "title": "重庆市人民政府办公厅关于印发《重庆市稳就业稳企业稳市场稳预期若干政策举措》的通知",
-  "url": "https://cq.gov.cn/zwgk/zfxxgkml/szfwj/xzgfxwj/szfbgt/202612/t20261219_16796031.html",
+  "uid": "a086b8495c8a",
+  "title": "稳就业稳企业稳市场稳预期重庆出台34条“促稳”新举措",
+  "url": "https://cq.gov.cn/ywdt/jrcq/202612/t20261220_16797622.html",
   "region": "重庆",
   "region_city": "重庆",
   "district": null,
@@ -17,20 +17,22 @@
   "detail_text": null
  },
  {
-  "uid": "ab4544eed7dd",
-  "title": "东莞 市 住房公积金 管理中心网站-关于2026年度 住房公积金 ...",
-  "url": "https://dggjj.dg.gov.cn/zwgk/zfxxgkml/qt/tzgg/content/post_4472090.html",
-  "region": "东莞",
-  "region_city": "东莞",
+  "uid": "153acdbd99e0",
+  "title": "湖北 公积金 ，重大变更！",
+  "url": "https://czj.wuhan.gov.cn/BMDT/TPYW/202608/t20260818_2835579.html",
+  "region": "武汉",
+  "region_city": "武汉",
   "district": null,
   "category": "社保公积金",
   "policy_type": "公积金",
-  "publish_date": "2025-12-06",
+  "publish_date": "2026-08-18",
   "effective_date": null,
-  "publisher": "东莞官方",
+  "publisher": "武汉政府网",
   "is_key": false,
-  "extracted": {},
+  "extracted": {
+   "ratio_range": "5%–12%（可自行选择）"
+  },
   "history": [],
-  "detail_text": "2025年12月6日&ensp;&#0183;&ensp;根据《东莞市人民政府关于印发〈东莞市住房公积金缴存管理办法〉的通知》（东府〔2023〕35号）第十四条“职工 … 阅读更多"
+  "detail_text": "2026年8月18日&ensp;&#0183;&ensp;住房公积金缴存基数，是计算每月公积金缴存额的核心依据，通常以职工本人上一年度的月平均工资为标准核定，每 …"
  }
 ]
