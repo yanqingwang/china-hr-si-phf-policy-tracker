@@ -1,12 +1,17 @@
 {
- "generated_at": "2026-12-20T19:43:57+00:00",
+ "generated_at": "2026-12-21T19:43:50+00:00",
  "policy": {
-  "new_count": 1,
-  "new_cities": 1,
+  "new_count": 5,
+  "new_cities": 4,
   "cities": [
+   "大连",
+   "昆明",
+   "泉州",
    "泸州"
   ],
   "top_types": {
+   "—": 3,
+   "社保-养老": 1,
    "社保-失业": 1
   }
  },
