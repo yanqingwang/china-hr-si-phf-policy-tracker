@@ -1,5 +1,26 @@
 [
   {
+    "uid": "79307f461e21",
+    "title": "让他们拥有一个温馨的家——重庆7050个友好阵地托起新就业群体安稳生活",
+    "url": "https://cq.gov.cn/ywdt/jrcq/202612/t20261226_16836192.html",
+    "publisher": "重庆官方",
+    "publisher_rank": 4,
+    "region": "重庆",
+    "region_city": "重庆",
+    "district": null,
+    "category": "其他",
+    "policy_type": "—",
+    "key": "de8862014edd",
+    "publish_date": null,
+    "effective_date": null,
+    "extracted": null,
+    "history": [],
+    "is_key": false,
+    "is_vendor": false,
+    "source_id": "city-portal",
+    "detail_text": null
+  },
+  {
     "uid": "67c63ae12d04",
     "title": "成都市科学技术局关于印发《成都市科技人才培育项目 资助 ...",
     "url": "https://cdst.chengdu.gov.cn/gkml/xzgfxwj/1499005711831531520.shtml",
@@ -16909,26 +16930,5 @@
     "source_id": "search-70cities",
     "detail_text": "1 天前&ensp;&#0183;&ensp;新乡市2026年度拟录用人员公示公告 12-03 2027年度新乡市工伤预防重点领域公告 12-02 关于发放2026年秋季学期市属技工 … 阅读更多",
     "quotes": []
-  },
-  {
-    "uid": "ea8f4f811b14",
-    "title": "三亚市人力资源开发局关于重新支付2026年第四批招用就业困...",
-    "url": "https://hrss.sanya.gov.cn/rsjsite/tzgg/202612/4bc7ed1c966845b980323196d888e685.shtml",
-    "publisher": "三亚官方",
-    "publisher_rank": 4,
-    "region": "三亚",
-    "region_city": "三亚",
-    "district": null,
-    "category": "HR 服务情报",
-    "policy_type": "—",
-    "key": "4e3a0b7c00fa",
-    "publish_date": null,
-    "effective_date": null,
-    "extracted": null,
-    "history": [],
-    "is_key": false,
-    "is_vendor": false,
-    "source_id": "city-portal",
-    "detail_text": null
   }
 ]

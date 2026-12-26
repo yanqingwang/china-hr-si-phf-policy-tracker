@@ -1,6 +1,6 @@
 # 中国 HR/SI/PHF 政策仓库
 
-**周期：2026-W52 · 生成于 2026-12-26（UTC）**
+**周期：2026-W52 · 生成于 2026-12-27（UTC）**
 
 ---
 
@@ -41,9 +41,6 @@
 | 秦皇岛 | —（市级） | — | — | — | 秦皇岛官方 | — | — | — | — | — | — | — | — | — | [原文](http://www.hbzwfw.gov.cn/hbzw/bszn/info/complex.do?itemId=377d2a36-7813-4b6c-86c7-3bfd89889021) <br>_—（数字化待补）_ |
 | 蚌埠 | —（市级） | 公积金 | — | — | 蚌埠官方 | — | — | — | — | — | — | — | — | — | [原文](https://zfgjj.bengbu.gov.cn/content/article/141127819) <br>_—（数字化待补）_ |
 | 西安 | —（市级） | ⭐ 公积金 | — | 2026-12-25 | 西安官方 | — | — | — | — | — | — | — | — | — | [原文](https://zfgjj.xa.gov.cn/gzdt/xzzfgs/xqjcgzs/2136354339152764930.html) <br>_—（数字化待补）_ |
-| 赣州 | —（市级） | 公积金 | — | — | 赣州官方 | — | — | — | — | — | — | — | — | — | [原文](https://zfgjj.ganzhou.gov.cn/gzszfjj/c102904/202612/53f954362b6e43e485a8649f04893375.shtml) <br>_—（数字化待补）_ |
-| 赣州 | 工业园区 | 公积金 | — | — | 赣州官方 | — | — | — | — | — | — | — | — | — | [原文](https://zfgjj.ganzhou.gov.cn/gzszfjj/c102904/202612/ce0d61fd2d854f188b0d6eb99b2b9b09.shtml) <br>_—（数字化待补）_ |
-| 赣州 | —（市级） | ⭐ 公积金-基数 | — | — | 赣州官方 | — | — | — | — | 24,304 | 12%<br><sub>弹性 5%–12%（不低于/不高于）</sub> | 12%<br><sub>弹性 5%–12%（不低于/不高于）</sub> | 1,950 | 5,832 | [原文](https://zfgjj.ganzhou.gov.cn/gzszfjj/c103430/202607/616e6f447b994708997219f5e2e1748f.shtml) <br>_🤖 自动提取，读原文复核_ |
 | 遵义 | —（市级） | 公积金 | — | 2026-12-16 | 遵义官方 | — | — | — | — | — | — | — | — | — | [原文](http://zfgjj.zunyi.gov.cn/zxdt/tzgg/202612/t20261216_91211025.html) <br>_—（数字化待补）_ |
 | 遵义 | —（市级） | ⭐ 公积金-缴存比例 | — | 2026-11-12 | 遵义官方 | — | — | — | — | — | — | — | — | — | [原文](http://zfgjj.zunyi.gov.cn/hdjl/cjwt/jcwt/202611/t20261112_91098027.html) <br>_—（数字化待补）_ |
 | 金华 | —（市级） | 社保-养老 | — | — | 金华官方 | — | — | — | — | — | — | — | — | — | [原文](https://jh.gov.cn/jh/bmdt/202612/2bc93f10182446cabeec1367e78bafd6.shtml) <br>_—（数字化待补）_ |
@@ -53,8 +50,8 @@
 
 ## 📡 覆盖统计（70 大中城市）
 
-本周发现式采集命中 **41/70** 城（含省域命中的归入对应市）。
-未覆盖城市：天津、石家庄、太原、呼和浩特、哈尔滨、上海、合肥、青岛、郑州、长沙、深圳、南宁、海口、成都、贵阳、兰州、西宁、乌鲁木齐、唐山、包头、锦州、吉林、安庆、九江、襄阳、岳阳、常德、湛江、北海、大理、拉萨、保定、邯郸、廊坊、大同、临汾、鄂尔多斯、鞍山、营口、四平、齐齐哈尔、大庆、常州、南通、盐城、泰州、绍兴、台州、嘉兴、芜湖、马鞍山、阜阳、莆田、漳州、上饶、宜春、潍坊、临沂、淄博、威海、新乡、南阳、商丘、开封、荆州、十堰、株洲、衡阳、珠海、佛山、东莞、中山、汕头、柳州、绵阳、德阳、宜宾、曲靖、咸阳、宝鸡、苏州、济源、仙桃、潜江、天门、五指山、琼海、文昌、万宁、东方、定州、辛集、石河子、阿拉尔、图木舒克、五家渠、北屯、铁门关、双河、可克达拉、昆玉、胡杨河、新星、白杨
+本周发现式采集命中 **39/70** 城（含省域命中的归入对应市）。
+未覆盖城市：天津、石家庄、太原、呼和浩特、长春、哈尔滨、上海、合肥、青岛、郑州、长沙、南宁、海口、成都、贵阳、兰州、西宁、乌鲁木齐、唐山、包头、锦州、吉林、安庆、九江、赣州、襄阳、岳阳、常德、湛江、北海、大理、拉萨、保定、邯郸、廊坊、大同、临汾、鄂尔多斯、鞍山、营口、四平、齐齐哈尔、大庆、常州、南通、盐城、泰州、绍兴、台州、嘉兴、芜湖、马鞍山、阜阳、莆田、漳州、上饶、宜春、潍坊、临沂、淄博、威海、新乡、南阳、商丘、开封、荆州、十堰、株洲、衡阳、珠海、佛山、东莞、中山、汕头、柳州、绵阳、德阳、宜宾、曲靖、咸阳、宝鸡、苏州、济源、仙桃、潜江、天门、五指山、琼海、文昌、万宁、东方、定州、辛集、石河子、阿拉尔、图木舒克、五家渠、北屯、铁门关、双河、可克达拉、昆玉、胡杨河、新星、白杨
 
 ---
 ### 关键原文摘录（社保公积金）
@@ -120,11 +117,6 @@
 > 「（二）住房公积金最高月缴存基数 2026年度职工住房公积金缴存基数上限为本市上一年度城镇非私营单位就业人员月平均工资的3倍，即33902元」
 > 「济南住房公积金中心关于调整2026年度住房公积金缴存基数的通知 首页 > 政府信息公开 > 政策法规 > 其他文件 索引号: 12370100745691483A/2026-65814 组配分类: 其他文件 成文日期: 2026-07-17 发布日期: 2026-07-17 发布机构: 济南住房公积金中心 统一编号:…」
 
-**公积金-基数｜赣州 · —** — [关于确定2026年我市住房公积金缴存基数及月缴存额上下限的通知](https://zfgjj.ganzhou.gov.cn/gzszfjj/c103430/202607/616e6f447b994708997219f5e2e1748f.shtml)
-> 「关于确定2026年我市住房公积金缴存基数及月缴存额上下限的通知 | 赣州市住房公积金管理中心 网站首页 新闻中心 机构职能 政务公开 政务服务 互动交流 业务指南 专题专栏 无障碍 关怀版 无障碍 当前位置： 首页 &nbsp;>&nbsp; 政务公开 &nbsp;>&nbsp; 政策法规 &nbsp;>&nbsp;…」
-> 「二、缴存基数及月缴存额上下限 依据 赣州市 202 5 年度城镇非私营单位在岗职工 月 平均工资 的 3 倍 和 202 6 年最低工资标准 核算确定， 202 6 年我市住房公积金缴存基数上 限为 24304 元、 下限 为 1950 元」
-> 「我市辖区内中央、省属驻市单位及灵活就业人员的住房公积金缴存比例、缴存基数及月缴存额标准，统一按照我市现行住房公积金缴存管理规定执行」
-
 **公积金-缴存比例｜遵义 · 2026-11-12** — [公积金我知道第一百三十五期之公积金缴存比例](http://zfgjj.zunyi.gov.cn/hdjl/cjwt/jcwt/202611/t20261112_91098027.html)
 > 「申请材料： ①住房公积金降低比例缴存申请表」
 > 「同一单位职工的缴存比例应一致，单位缴存比例和职工缴存比例应一致」
@@ -155,7 +147,7 @@
 **宁波 · —（历史版本 1 条）**
 - — · [2022年度全市人力社保事业发展计划执行情况](https://rsj.ningbo.gov.cn/art/2023/3/15/art_1229676732_4223624.html)
 
-**惠州 · —（历史版本 12 条）**
+**惠州 · —（历史版本 11 条）**
 - — · [关于退回多享受社会保险待遇催告书的送达公告](http://rsj.huizhou.gov.cn/ywzt/shbz/sbtzgg/content/post_5784586.html)
 - — · [2025年度惠州市社会保险信息披露](http://rsj.huizhou.gov.cn/ywzt/shbz/sbtzgg/content/post_5777027.html)
 - — · [惠州市社会保险基金管理局送达公告](http://rsj.huizhou.gov.cn/ywzt/shbz/sbtzgg/content/post_5759715.html)
@@ -163,7 +155,6 @@
 - — · [惠州市社会保险基金管理局仲恺分局关于黄运娇等4人社会保险基金待遇追回决定书送达公告](http://rsj.huizhou.gov.cn/ywzt/shbz/sbtzgg/content/post_5571938.html)
 - — · [关于违规补缴领取社会保险待遇的公告](http://rsj.huizhou.gov.cn/ywzt/shbz/sbtzgg/content/post_5526147.html)
 - — · [惠州市社会保险基金管理局仲恺分局送达公告（郑海军）](http://rsj.huizhou.gov.cn/ywzt/shbz/sbtzgg/content/post_5492658.html)
-- — · [想查看社保业务办理进度和结果，请关注这里！](http://rsj.huizhou.gov.cn/ywzt/shbz/sbtzgg/content/post_5468416.html)
 - — · [抵扣多享受社会保险待遇决定书（王华）](http://rsj.huizhou.gov.cn/ywzt/shbz/sbtzgg/content/post_5467297.html)
 - — · [惠州市合作银行经办社会保险业务事项清单公示](http://rsj.huizhou.gov.cn/ywzt/shbz/sbtzgg/content/post_5350056.html)
 - — · [2023年度惠州市社会保险信息披露](http://rsj.huizhou.gov.cn/ywzt/shbz/sbtzgg/content/post_5242131.html)
@@ -278,27 +269,6 @@
 - 2024-12-31 · [中心关于印发《西安市住房公积金行政执法实施细则》的通知](https://zfgjj.xa.gov.cn/xxgk/zcfg/1873994832916004866.html)
 - — · [关于农业银行西安凤新路支行住房公积金服务网点暂停办理业务的通告](https://zfgjj.xa.gov.cn/gzdt/tzgg/2081589574912532482.html)
 - — · [关于张杰反映西安天天木屋餐饮管理有限公司未按规定缴存住房公积金的《询问通知书》的送达公告](https://zfgjj.xa.gov.cn/gzdt/xzzfgs/xwtzs/2131301987534278658.html)
-
-**赣州 · 公积金（历史版本 19 条）**
-- — · [于都分中心精准开展政策宣讲推动全县教育群体缴存公积金](https://zfgjj.ganzhou.gov.cn/gzszfjj/c102904/202612/e5fc5af78407499e8327056bcf94622c.shtml)
-- — · [暖心党建送服务安居惠民暖人心——市住房公积金管理中心积极参与市直机关暖心党建服务周系列活动](https://zfgjj.ganzhou.gov.cn/gzszfjj/c102904/202612/0f59d2c577fd4eaabc6fd92bc8745766.shtml)
-- — · [健全缴存机制聚力稳业安居我市召开灵活就业人员参加住房公积金制度工作座谈会](https://zfgjj.ganzhou.gov.cn/gzszfjj/c102904/202612/8a48742cb85d4f7280f618b4047f9200.shtml)
-- — · [深学细悟强担当青春赋能促发展——市住房公积金管理中心开展青年理论学习小组“读书会”第三次集中](https://zfgjj.ganzhou.gov.cn/gzszfjj/c102904/202612/d67b912f130e4de19d147513b70113ee.shtml)
-- — · [住房公积金维权告知书](https://zfgjj.ganzhou.gov.cn/gzszfjj/c102906/202608/52c00d5fdb0e4ab3a90757af0aa93899.shtml)
-- — · [关于启用赣州市住房公积金管理中心行政执法专用章的通告](https://zfgjj.ganzhou.gov.cn/gzszfjj/c102906/202612/1e9ec1a9252f42f19c3f47f9409552dd.shtml)
-- — · [关于李开容投诉赣州中睿汽车销售有限公司未按规定缴存住房公积金案件《调查通知书》的送达公告](https://zfgjj.ganzhou.gov.cn/gzszfjj/c102906/202612/63229e07d3064fb6b72f89adbcc649a6.shtml)
-- — · [赣州市住房公积金管理中心关于2026年年终结转暂停办理业务的通告](https://zfgjj.ganzhou.gov.cn/gzszfjj/c102906/202612/aefb78658f894682a2784d45ba5422bf.shtml)
-- — · [关于吴一平投诉瑞金清泉矿业集团有限公司未按规定缴存住房公积金案件《责令限期缴存决定书》的送达](https://zfgjj.ganzhou.gov.cn/gzszfjj/c102906/202612/61453970cf0b4167b191a721c2792b2f.shtml)
-- — · [关于开展提取住房公积金支付自住住房物业费业务的通知](https://zfgjj.ganzhou.gov.cn/gzszfjj/c103430/202609/ac47d35be504487c91004ade0ee4bfdb.shtml)
-- — · [关于印发《赣州市住房公积金归集业务操作细则》《赣州市住房公积金提取业务操作细则》《赣州市住房](https://zfgjj.ganzhou.gov.cn/gzszfjj/c103431/202605/07bba404126144fe95f2de768abfe3c0.shtml)
-- — · [延续和完善我市灵活就业人员缴存和使用住房公积金政策的解读](https://zfgjj.ganzhou.gov.cn/gzszfjj/zcjd/202507/9f0fe51aea3f4f41bbd7afc57266f815.shtml)
-- — · [优化调整我市住房公积金部分贷款业务政策的解读](https://zfgjj.ganzhou.gov.cn/gzszfjj/zcjd/202507/02c07a65c51b42a3ac66f002b0755cc6.shtml)
-- — · [支持使用住房公积金购买配售型保障性住房（含人才住房）政策的解读](https://zfgjj.ganzhou.gov.cn/gzszfjj/zcjd/202507/64c5ebff34ce47a2ae0036e85480a48a.shtml)
-- — · [关于优化提取住房公积金偿还商业性个人住房贷款本息政策的解读](https://zfgjj.ganzhou.gov.cn/gzszfjj/zcjd/202504/6547c7422f9c47af80c33499b04478fa.shtml)
-- — · [关于支持住宅小区老旧电梯更新改造提取住房公积金政策的解读](https://zfgjj.ganzhou.gov.cn/gzszfjj/zcjd/202504/06eb84869e204dfe970ca0c3c3dd44fe.shtml)
-- — · [“支部联建强堡垒公积金服务再提升”市中心机关第二党支部开展市县联动主题党日活动](https://zfgjj.ganzhou.gov.cn/gzszfjj/jgdj/202607/811edbd79cec48df96f21c6c9b6b34dd.shtml)
-- — · [市住房公积金管理中心机关第三党支部召开2024年度组织生活会](https://zfgjj.ganzhou.gov.cn/gzszfjj/jgdj/202504/b624955e61234f2190c225ece405876a.shtml)
-- — · [市住房公积金管理中心机关党委举办2025年党务工作实操培训](https://zfgjj.ganzhou.gov.cn/gzszfjj/jgdj/202503/c21769bea1f94dfc93fbce36ba8e68fb.shtml)
 
 **遵义 · 公积金（历史版本 29 条）**
 - 2026-12-15 · [公积金我知道第一百三十六期之购买新建自住住房贷款申请资料](http://zfgjj.zunyi.gov.cn/hdjl/cjwt/dkwt/202612/t20261215_91205424.html)
@@ -422,7 +392,7 @@
 ---
 ## HR 服务情报
 
-- 【—】[Yantai - 烟台 市人力资源社会保障局](https://rshj.yantai.gov.cn/index.html) — — · 烟台官方 · 烟台
+- 【2026-09-17】[广东省人力资源和社会保障厅 广东省财政厅 国家税务总局 ...](https://guangdong.chinatax.gov.cn/gdsw/ssfggds/2026-10/08/content_b40dcb7bf605411fbb12e0f81281dc6b.shtml) — 2026-09-17 · 深圳政府网 · 深圳(省域)
 - 【—】[三亚市人力资源开发局关于2026年11月登记失业半年以上人员...](https://hrss.sanya.gov.cn/rsjsite/tzgg/202612/5f2e9e76c98c4c67968ec68a8f0645e4.shtml) — — · 三亚官方 · 三亚
 - 【—】[三亚市人力资源开发局关于2026年11月就业困难人员灵活就业...](https://hrss.sanya.gov.cn/rsjsite/tzgg/202612/459e47d1e372408186db111862cc4992.shtml) — — · 三亚官方 · 三亚
 - 【—】[三亚市人力资源开发局关于三亚市2026年（第五批）就业见习...](https://hrss.sanya.gov.cn/rsjsite/tzgg/202612/b8342fe02c01482cade02d49f8753ed1.shtml) — — · 三亚官方 · 三亚
@@ -449,7 +419,6 @@
 ---
 ## 其他
 
-- 【—】[成都市科学技术局关于印发《成都市科技人才培育项目 资助 ...](https://cdst.chengdu.gov.cn/gkml/xzgfxwj/1499005711831531520.shtml) — — · 长春政府网 · 长春
 - 【—】[喜报！来琼在琼就业，海南诚意满满！](https://hrss.sanya.gov.cn/rsjsite/gzdt/202612/e94afac498884454950e60fbe039da59.shtml) — — · 三亚官方 · 三亚
 - 【—】[驿站搭桥，他们在“家门口”就业](https://hrss.sanya.gov.cn/rsjsite/gzdt/202612/c2e182407a5b419ca529fd7bf23fcd19.shtml) — — · 三亚官方 · 三亚
 - 【—】[从就业育人“小课堂”到自贸港建设“大现场”](https://hrss.sanya.gov.cn/rsjsite/gzdt/202612/0e18c7c18a8b455b99c4b92afbfe9b47.shtml) — — · 三亚官方 · 三亚
@@ -473,6 +442,7 @@
 - 【—】[超龄劳动者《用工协议》到期后，用人单位不续签需要补偿吗？](https://rsj.beijing.gov.cn/qaknowledge/202611/t20261130_4960897.html) — — · 北京官方 · 北京
 - 【—】[超龄劳动者与用人单位发生哪些劳动争议，可以申请劳动仲裁？](https://rsj.beijing.gov.cn/qaknowledge/202611/t20261102_4927814.html) — — · 北京官方 · 北京
 - 【—】[工伤认定结论查询](https://fuwu.rsj.beijing.gov.cn/zhrs/sbgsyjs/conclusion-query-rd) — — · 北京官方 · 北京
+- 【—】[劳动能力鉴定结论电子文书](https://fuwu.rsj.beijing.gov.cn/zhrs/sbgsyjs/electronic-delivery) — — · 北京官方 · 北京
 
 ---
 
