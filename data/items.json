@@ -1,5 +1,34 @@
 [
   {
+    "uid": "246de3eaaaa8",
+    "title": "哈市调整2026年度职工 住房公积金缴存基数 上限 - 哈尔滨 市 ...",
+    "url": "https://www.harbin.gov.cn/haerbin/c104696/202607/c01_1135546.shtml",
+    "publisher": "哈尔滨政府网",
+    "publisher_rank": 4,
+    "region": "哈尔滨",
+    "region_city": "哈尔滨",
+    "district": null,
+    "category": "社保公积金",
+    "policy_type": "公积金-基数",
+    "key": "a1059054f7cc",
+    "publish_date": "2026-07-16",
+    "effective_date": null,
+    "extracted": {
+      "base_new": 28430,
+      "cap_new": 28430
+    },
+    "history": [],
+    "is_key": true,
+    "is_vendor": false,
+    "source_id": "search-70cities",
+    "detail_text": "2026年7月16日&ensp;&#0183;&ensp;7月15日，哈尔滨住房公积金管理中心下发《关于调整2026年度职工住房公积金缴存基数上限的通知》。 根据《通知 … 阅读更多",
+    "quotes": [
+      "本次缴存基数上限自通知发布之日起执行，2026年1月1日至基数调整当日产生的缴存额差额，各单位须完成补缴",
+      "根据《通知》，2026年哈尔滨市住房公积金缴存基数上限为28430元，对应月缴存额上限为6824元",
+      "哈市调整2026年度职工住房公积金缴存基数上限 - 哈尔滨市人民政府 哈尔滨天气 城市日历 无障碍 关怀版 个人用户中心 无障碍 | 关怀版 | 简体版 | 繁体版 | English | Pусский | 登录 | 注册 退出 | 网站支持IPv6 个人用户中心 统一身份认证 搜 索 高级搜索 --> 关键词： …"
+    ]
+  },
+  {
     "uid": "79307f461e21",
     "title": "让他们拥有一个温馨的家——重庆7050个友好阵地托起新就业群体安稳生活",
     "url": "https://cq.gov.cn/ywdt/jrcq/202612/t20261226_16836192.html",
@@ -16907,28 +16936,6 @@
     "source_id": "search-70cities",
     "detail_text": "2 天之前&ensp;&#0183;&ensp;2026年度盐城市人事考试业务办理入口 [07-28] 关于2026年度一级注册消防工程师资格考试工作有关事项的通知 [08-03] 关 … 阅读更多",
     "dup_links": [],
-    "quotes": []
-  },
-  {
-    "uid": "573e9cc9bb79",
-    "title": "新乡 市人力资源和社会保障局",
-    "url": "https://hrss.xinxiang.gov.cn/index.html",
-    "publisher": "新乡官方",
-    "publisher_rank": 4,
-    "region": "新乡",
-    "region_city": "新乡",
-    "district": null,
-    "category": "HR 服务情报",
-    "policy_type": "—",
-    "key": "5881653314fc",
-    "publish_date": null,
-    "effective_date": null,
-    "extracted": null,
-    "history": [],
-    "is_key": false,
-    "is_vendor": false,
-    "source_id": "search-70cities",
-    "detail_text": "1 天前&ensp;&#0183;&ensp;新乡市2026年度拟录用人员公示公告 12-03 2027年度新乡市工伤预防重点领域公告 12-02 关于发放2026年秋季学期市属技工 … 阅读更多",
     "quotes": []
   }
 ]

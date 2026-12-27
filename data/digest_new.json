@@ -1,19 +1,22 @@
 [
  {
-  "uid": "79307f461e21",
-  "title": "让他们拥有一个温馨的家——重庆7050个友好阵地托起新就业群体安稳生活",
-  "url": "https://cq.gov.cn/ywdt/jrcq/202612/t20261226_16836192.html",
-  "region": "重庆",
-  "region_city": "重庆",
+  "uid": "246de3eaaaa8",
+  "title": "哈市调整2026年度职工 住房公积金缴存基数 上限 - 哈尔滨 市 ...",
+  "url": "https://www.harbin.gov.cn/haerbin/c104696/202607/c01_1135546.shtml",
+  "region": "哈尔滨",
+  "region_city": "哈尔滨",
   "district": null,
-  "category": "其他",
-  "policy_type": "—",
-  "publish_date": null,
+  "category": "社保公积金",
+  "policy_type": "公积金-基数",
+  "publish_date": "2026-07-16",
   "effective_date": null,
-  "publisher": "重庆官方",
-  "is_key": false,
-  "extracted": null,
+  "publisher": "哈尔滨政府网",
+  "is_key": true,
+  "extracted": {
+   "base_new": 28430,
+   "cap_new": 28430
+  },
   "history": [],
-  "detail_text": null
+  "detail_text": "2026年7月16日&ensp;&#0183;&ensp;7月15日，哈尔滨住房公积金管理中心下发《关于调整2026年度职工住房公积金缴存基数上限的通知》。 根据《通知 … 阅读更多"
  }
 ]
