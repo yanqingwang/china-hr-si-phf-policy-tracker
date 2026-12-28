@@ -1,12 +1,15 @@
 {
- "generated_at": "2026-12-27T19:44:01+00:00",
+ "generated_at": "2026-12-28T19:43:01+00:00",
  "policy": {
-  "new_count": 1,
-  "new_cities": 1,
+  "new_count": 3,
+  "new_cities": 3,
   "cities": [
+   "南昌",
+   "大连",
    "泸州"
   ],
   "top_types": {
+   "—": 2,
    "社保-失业": 1
   }
  },
